@@ -1,5 +1,8 @@
 # MENACE — Matchbox Educable Noughts and Crosses Engine
-
+![Tests](https://github.com/HerbertDaca/MENACE-project/actions/workflows/tests.yml/badge.svg)
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![Benchmark](https://img.shields.io/badge/Evaluation-150%2C000%20games-blue)
+![Win rate](https://img.shields.io/badge/Win%20rate-88.68%25-brightgreen)
 A tabular reinforcement learning experiment in Python, inspired by Donald Michie's MENACE. The agent learns tic-tac-toe through repeated games and weighted random action selection, without a neural network, search algorithm or hand-coded strategy.
 
 This revision preserves the original matchbox learning rule and adds safe model loading, automated regression tests and a reproducible evaluation of learning progress.
