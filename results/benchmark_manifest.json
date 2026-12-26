@@ -1,0 +1,24 @@
+{
+  "training_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "checkpoints": [
+    0,
+    100,
+    1000,
+    10000,
+    100000
+  ],
+  "evaluation_games_per_seed_per_checkpoint": 10000,
+  "training": "fresh model per seed; cumulative self-policy vs uniform random as *",
+  "evaluation": "frozen policy vs uniform random as *; independent RNG streams, same seed at all checkpoints per run",
+  "python": "3.12.16",
+  "reward": {
+    "win": 3,
+    "draw": 1,
+    "lose": -1
+  },
+  "min_weight": 1
+}
